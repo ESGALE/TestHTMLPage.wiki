@@ -11,7 +11,6 @@
 * [Description Plugin M. Cerf-ridors](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers)<br>
    * [Installation](https://github.com/ESGALE/Wiki-Guide/wiki/Installation)<br>
    * [Paramètres généraux](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers#-param%C3%A8tres-g%C3%A9n%C3%A9raux)<br>
-   * [Génération couche](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers#-g%C3%A9n%C3%A9ration-des-couches)<br>
    * [Génération corridors](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Plugin-M.-Sentiers#-g%C3%A9n%C3%A9ration-des-corridors-)<br>
    * [Code python](https://github.com/ESGALE/Wiki-Guide/wiki/Description-Code-Python-MSentiers)
 
