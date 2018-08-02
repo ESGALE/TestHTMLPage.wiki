@@ -4,7 +4,6 @@
 
 * [Méthodologie](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes)<br>
    * [Critères](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#1-d%C3%A9termination-des-facteurs-environnementaux-)<br>
-   * [Prétraitements](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#2-donn%C3%A9es-et-leurs-pr%C3%A9traitements-)<br>
    * [Matrice de résistance](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#3-matrice-de-potentialit%C3%A9-)<br>
    * [Analyses spatiales](https://github.com/ESGALE/Wiki-Guide/wiki/Les-m%C3%A9thodes#4d%C3%A9termination-des-corridors-potentiels-)<br>
 * [Les résultats attendus](https://github.com/ESGALE/Wiki-Guide/wiki/Les-r%C3%A9sultats-attendus)<br>
